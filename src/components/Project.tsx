@@ -23,6 +23,7 @@ function Project() {
             <div className="project">
                 <a href="https://github.com/olakunmi19/expense_tracker_app" target="_blank" rel="noreferrer"><img src={mock08} className="zoom" alt="thumbnail" width="100%"/></a>
                 <a href="https://github.com/olakunmi19/expense_tracker_app" target="_blank" rel="noreferrer"><h2>Expense Tracker</h2></a>
+                <p>A mobile expense tracking application engineered in Flutter and Dart featuring reactive state management, daily expenditure logging, and weekly financial bar chart visualizations.</p>
             </div>
             <div className="project">
                 <a href="https://github.com/olakunmi19/log_in_page" target="_blank" rel="noreferrer"><img src={mock07} className="zoom" alt="thumbnail" width="100%"/></a>
