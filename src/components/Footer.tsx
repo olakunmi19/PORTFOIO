@@ -8,7 +8,7 @@ function Footer() {
       <div>
         <a href="https://github.com/olakunmi19" target="_blank" rel="noreferrer"><GitHubIcon/></a>
       </div>
-      <p>A portfolio designed & built by <a href="https://github.com/yujisatojr/react-portfolio-template" target="_blank" rel="noreferrer">Yuji Sato</a> with 💜</p>
+    
     </footer>
   );
 }
